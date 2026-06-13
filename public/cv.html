@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Fatoba Olumide - Full Stack, Backend, Web3, and Three.js Developer CV" />
+  <title>Fatoba Olumide - CV</title>
+  <style>
+    :root { --ink: #15151a; --muted: #5c5c66; --line: #d9d9df; --accent: #6847d9; --soft: #f4f2fb; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #e9e9ed; color: var(--ink); font-family: Arial, "Liberation Sans", sans-serif; font-size: 10.2pt; line-height: 1.42; }
+    a { color: inherit; text-decoration: none; }
+    .page { width: 210mm; min-height: 297mm; margin: 18px auto; padding: 15mm 16mm 14mm; background: white; box-shadow: 0 8px 30px rgba(20, 20, 30, .12); position: relative; }
+    .page::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 5px; background: linear-gradient(#6847d9, #9b7cff, #b8ff65); }
+    .header { display: grid; grid-template-columns: 1fr auto; gap: 24px; align-items: end; padding-bottom: 17px; border-bottom: 2px solid var(--ink); }
+    .name { margin: 0; font-size: 32pt; line-height: .95; letter-spacing: -1.6px; text-transform: uppercase; }
+    .name span { color: var(--accent); }
+    .headline { margin: 9px 0 0; color: var(--muted); font-size: 10.5pt; font-weight: 700; letter-spacing: .4px; text-transform: uppercase; }
+    .contact { display: grid; gap: 3px; text-align: right; font-size: 8.8pt; color: var(--muted); }
+    .contact a:hover { color: var(--accent); }
+    .summary { display: grid; grid-template-columns: 1fr 150px; gap: 26px; padding: 19px 0 18px; border-bottom: 1px solid var(--line); }
+    .summary p { margin: 0; font-size: 10.5pt; }
+    .proof { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .proof div { padding: 9px; background: var(--soft); border-radius: 5px; }
+    .proof strong { display: block; color: var(--accent); font-size: 17pt; line-height: 1; }
+    .proof span { color: var(--muted); font-size: 7pt; font-weight: 700; letter-spacing: .5px; text-transform: uppercase; }
+    .layout { display: grid; grid-template-columns: 1fr 175px; gap: 28px; padding-top: 18px; }
+    h2 { margin: 0 0 12px; font-size: 10pt; letter-spacing: 1.3px; text-transform: uppercase; }
+    h2::after { content: ""; display: inline-block; width: 28px; height: 2px; margin: 0 0 3px 9px; background: var(--accent); }
+    .role { padding: 0 0 15px 15px; margin-bottom: 14px; border-left: 2px solid var(--line); position: relative; break-inside: avoid; }
+    .role::before { content: ""; position: absolute; width: 7px; height: 7px; left: -4.5px; top: 4px; border-radius: 50%; background: var(--accent); }
+    .role-header { display: flex; justify-content: space-between; gap: 15px; align-items: baseline; }
+    .role h3 { margin: 0; font-size: 12.2pt; }
+    .date { flex: 0 0 auto; color: var(--accent); font-size: 7.8pt; font-weight: 700; letter-spacing: .35px; text-transform: uppercase; }
+    .company { margin: 2px 0 7px; color: var(--muted); font-size: 8.7pt; font-weight: 700; }
+    ul { margin: 0; padding-left: 15px; }
+    li { margin-bottom: 4px; }
+    li::marker { color: var(--accent); }
+    .sidebar section { margin-bottom: 21px; break-inside: avoid; }
+    .skill-group { margin-bottom: 12px; }
+    .skill-group h3 { margin: 0 0 4px; color: var(--accent); font-size: 8pt; letter-spacing: .7px; text-transform: uppercase; }
+    .skill-group p { margin: 0; color: var(--muted); font-size: 8.8pt; line-height: 1.5; }
+    .education strong { display: block; font-size: 9.5pt; }
+    .education span { display: block; margin-top: 3px; color: var(--muted); font-size: 8.6pt; }
+    .project { padding: 11px 0; border-top: 1px solid var(--line); break-inside: avoid; }
+    .project:first-of-type { padding-top: 0; border: 0; }
+    .project h3 { margin: 0 0 3px; font-size: 10.5pt; }
+    .project p { margin: 0 0 5px; color: var(--muted); font-size: 9pt; }
+    .project small { color: var(--accent); font-size: 7.7pt; font-weight: 700; letter-spacing: .25px; text-transform: uppercase; }
+    .footer { position: absolute; left: 16mm; right: 16mm; bottom: 8mm; display: flex; justify-content: space-between; padding-top: 6px; border-top: 1px solid var(--line); color: #8a8a92; font-size: 7pt; letter-spacing: .5px; text-transform: uppercase; }
+    .print-button { position: fixed; right: 24px; bottom: 24px; padding: 12px 18px; border: 0; border-radius: 99px; background: var(--ink); color: white; font-weight: 700; cursor: pointer; box-shadow: 0 8px 25px rgba(0, 0, 0, .2); }
+    @page { size: A4; margin: 0; }
+    @media print {
+      body { background: white; }
+      .page { width: 250mm; min-height: 353.57mm; margin: 0; box-shadow: none; break-after: page; zoom: .84; }
+      .page:last-of-type { break-after: auto; }
+      .print-button { display: none; }
+    }
+    @media screen and (max-width: 820px) {
+      body { background: white; }
+      .page { width: 100%; min-height: 0; margin: 0; padding: 28px 24px 55px; box-shadow: none; }
+      .header, .summary, .layout { grid-template-columns: 1fr; }
+      .contact { text-align: left; }
+      .proof { max-width: 260px; }
+      .footer { position: static; margin-top: 30px; }
+    }
+  </style>
+</head>
+<body>
+  <article class="page">
+    <header class="header">
+      <div>
+        <h1 class="name">Fatoba <span>Olumide</span></h1>
+        <p class="headline">Full Stack &amp; Backend Developer | Web3 | Three.js</p>
+      </div>
+      <div class="contact">
+        <span>Lagos, Nigeria</span>
+        <a href="mailto:kratosolomon25@gmail.com">kratosolomon25@gmail.com</a>
+        <span><a href="tel:+2347074332463">+234 707 433 2463</a> &middot; WhatsApp: <a href="https://wa.me/2347061578683">+234 706 157 8683</a></span>
+        <a href="https://github.com/123ol">github.com/123ol</a>
+      </div>
+    </header>
+
+    <section class="summary">
+      <p>Product-minded full stack and backend developer with 8+ years of hands-on experience turning ambitious ideas into reliable software. Builds scalable APIs, database systems, Web3 products, responsive web and mobile interfaces, and immersive browser-based 3D experiences. Comfortable owning products across the stack, from architecture and implementation to performance and delivery.</p>
+      <div class="proof">
+        <div><strong>8+</strong><span>Years building</span></div>
+        <div><strong>100+</strong><span>Products shipped</span></div>
+      </div>
+    </section>
+
+    <div class="layout">
+      <main>
+        <h2>Professional Experience</h2>
+
+        <section class="role">
+          <div class="role-header"><h3>Full Stack / Web3 Engineer</h3><span class="date">Jan 2025 - Present</span></div>
+          <p class="company">Nige Coin &middot; Remote, Lagos</p>
+          <ul>
+            <li>Lead development of a Web3 Telegram mini-app for airdrops, gamified daily tasks, referrals, leaderboards, and community engagement.</li>
+            <li>Build secure wallet connections, token distribution flows, reward tracking, and server-side application logic.</li>
+            <li>Develop administration dashboards for user growth, campaign management, and activity moderation.</li>
+            <li>Optimize frontend and backend systems to support thousands of active users and continued product growth.</li>
+          </ul>
+        </section>
+
+        <section class="role">
+          <div class="role-header"><h3>Full Stack / Web3 Engineer</h3><span class="date">Jun 2024 - Present</span></div>
+          <p class="company">WeSave VTU &middot; Remote</p>
+          <ul>
+            <li>Build a Telegram mini-app that enables users to purchase airtime, mobile data, and virtual products using cryptocurrency.</li>
+            <li>Implement TON wallet connections, token payment workflows, transaction verification, and purchase tracking.</li>
+            <li>Develop responsive customer dashboards and backend services for secure, transparent transaction processing.</li>
+          </ul>
+        </section>
+
+        <section class="role">
+          <div class="role-header"><h3>Full Stack Engineer - Contract</h3><span class="date">Sep 2024 - 2025</span></div>
+          <p class="company">T21 Project &middot; Remote</p>
+          <ul>
+            <li>Spearheaded development of a full-featured learning management system for students, teachers, and administrators.</li>
+            <li>Built responsive course, announcement, quiz-attempt, withdrawal, and role-based dashboard experiences with React and Tailwind CSS.</li>
+            <li>Integrated APIs and contributed backend CRUD operations, data handling, and application logic.</li>
+          </ul>
+        </section>
+
+        <section class="role">
+          <div class="role-header"><h3>React Developer</h3><span class="date">Jan 2024 - 2024</span></div>
+          <p class="company">Groverse &middot; Remote, Lagos</p>
+          <ul>
+            <li>Developed web and mobile products for real-time solar-system monitoring, control, and energy-consumption management.</li>
+            <li>Engineered a points-based reward system and product-purchase journeys powered by earned energy rewards.</li>
+            <li>Delivered responsive, accessible interfaces with React, React Native, and Tailwind CSS.</li>
+          </ul>
+        </section>
+      </main>
+
+      <aside class="sidebar">
+        <section>
+          <h2>Core Skills</h2>
+          <div class="skill-group"><h3>Frontend</h3><p>React.js, Next.js, React Native, TypeScript, JavaScript, Tailwind CSS, HTML5, CSS/SASS</p></div>
+          <div class="skill-group"><h3>Backend</h3><p>Node.js, Express.js, Laravel, PHP, REST APIs, authentication, authorization, payment workflows</p></div>
+          <div class="skill-group"><h3>Data</h3><p>MySQL, MongoDB, Redis, Firebase, Cloud Firestore, Realtime Database</p></div>
+          <div class="skill-group"><h3>3D &amp; Web3</h3><p>Three.js, React Three Fiber, 3D game development, Web3.js, TON, Solana, wallet integrations</p></div>
+          <div class="skill-group"><h3>Engineering</h3><p>Git, GitHub Actions, GitLab, Redux, Zustand, Jotai, clean architecture, TDD, Agile</p></div>
+        </section>
+
+        <section class="education">
+          <h2>Education</h2>
+          <strong>Federal University Oye-Ekiti</strong>
+          <span>Bachelor of Arts</span>
+          <span>Second Class Honours</span>
+          <span>2019 - 2024 &middot; Ekiti State, Nigeria</span>
+        </section>
+      </aside>
+    </div>
+    <footer class="footer"><span>Fatoba Olumide</span><span>Page 1 of 2</span></footer>
+  </article>
+
+  <article class="page">
+    <header class="header">
+      <div>
+        <h1 class="name" style="font-size: 23pt">Selected <span>Engineering Work</span></h1>
+        <p class="headline">Products, platforms, automation, and immersive experiences</p>
+      </div>
+      <div class="contact"><a href="https://github.com/123ol">github.com/123ol</a><a href="mailto:kratosolomon25@gmail.com">kratosolomon25@gmail.com</a></div>
+    </header>
+
+    <div class="layout" style="grid-template-columns: 1fr 210px">
+      <main>
+        <h2>Selected Projects</h2>
+        <section class="project">
+          <h3>Solana Trading Bot</h3>
+          <p>Automated cryptocurrency trading system with Solana API integrations, execution logic, monitoring, reporting, Redis caching, and database-backed operational data.</p>
+          <small>Node.js &middot; TypeScript &middot; Redis &middot; MySQL &middot; Solana</small>
+        </section>
+        <section class="project">
+          <h3>Importa</h3>
+          <p>Fintech product with responsive customer interfaces, authentication, user management, payment and transaction workflows, backend APIs, and database integrations.</p>
+          <small>React &middot; Tailwind CSS &middot; Node.js &middot; Express.js &middot; MySQL</small>
+        </section>
+        <section class="project">
+          <h3>MapTerra</h3>
+          <p>Real-estate marketplace connecting buyers, sellers, and investors through property discovery, search, listing management, location features, and role-specific dashboards.</p>
+          <small>React &middot; Tailwind CSS &middot; Node.js &middot; Express.js &middot; MongoDB</small>
+        </section>
+        <section class="project">
+          <h3>Browser-Based 3D Games &amp; Experiences</h3>
+          <p>Interactive browser experiences using real-time 3D scenes, animation systems, responsive controls, particle effects, and performance-conscious rendering.</p>
+          <small>Three.js &middot; React Three Fiber &middot; JavaScript &middot; WebGL</small>
+        </section>
+        <section class="project">
+          <h3>Drilling Operations Platform</h3>
+          <p>Service-management platform for drilling projects, customer requests, files, operations, and administration, supported by backend APIs and database workflows.</p>
+          <small>React &middot; Node.js &middot; Express.js &middot; MongoDB</small>
+        </section>
+        <section class="project">
+          <h3>Vowpad</h3>
+          <p>Collaborative project-management and scheduling platform with role-based dashboards, team workflows, backend services, and relational data management.</p>
+          <small>Laravel &middot; PHP &middot; MySQL &middot; JavaScript</small>
+        </section>
+      </main>
+
+      <aside class="sidebar">
+        <section>
+          <h2>What I Deliver</h2>
+          <div class="skill-group"><h3>Product Engineering</h3><p>End-to-end ownership from requirements and architecture through implementation, integration, testing, and refinement.</p></div>
+          <div class="skill-group"><h3>Backend Systems</h3><p>Scalable APIs, application logic, data models, caching, authentication, authorization, payments, and external services.</p></div>
+          <div class="skill-group"><h3>Frontend &amp; Mobile</h3><p>Responsive product interfaces, dashboards, real-time views, accessible interactions, and cross-platform mobile applications.</p></div>
+          <div class="skill-group"><h3>Web3 &amp; 3D</h3><p>Wallet connections, blockchain transactions, Telegram mini-apps, real-time 3D scenes, and browser-based games.</p></div>
+        </section>
+
+        <section>
+          <h2>Working Style</h2>
+          <ul>
+            <li>Product-focused and adaptable</li>
+            <li>Clear cross-functional collaboration</li>
+            <li>Performance and maintainability minded</li>
+            <li>Comfortable across frontend and backend</li>
+            <li>Strong visual and UX sensibility</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Contact</h2>
+          <div class="skill-group"><h3>Email</h3><p><a href="mailto:kratosolomon25@gmail.com">kratosolomon25@gmail.com</a></p></div>
+          <div class="skill-group"><h3>Call</h3><p><a href="tel:+2347074332463">+234 707 433 2463</a></p></div>
+          <div class="skill-group"><h3>WhatsApp</h3><p><a href="https://wa.me/2347061578683">+234 706 157 8683</a></p></div>
+          <div class="skill-group"><h3>GitHub</h3><p><a href="https://github.com/123ol">github.com/123ol</a></p></div>
+        </section>
+      </aside>
+    </div>
+    <footer class="footer"><span>Fatoba Olumide &middot; Full Stack / Backend / Web3 / Three.js</span><span>Page 2 of 2</span></footer>
+  </article>
+
+  <button class="print-button" onclick="window.print()">Print / Save PDF</button>
+</body>
+</html>

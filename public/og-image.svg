@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs><radialGradient id="g"><stop stop-color="#7c5cff"/><stop offset="1" stop-color="#07070a"/></radialGradient></defs>
+  <rect width="1200" height="630" fill="#07070a"/><circle cx="910" cy="300" r="380" fill="url(#g)" opacity=".55"/>
+  <text x="90" y="260" fill="#b8ff65" font-family="monospace" font-size="25">FULL STACK DEVELOPER</text>
+  <text x="90" y="350" fill="#f5f2ea" font-family="Arial,sans-serif" font-weight="700" font-size="65">Building digital products</text>
+  <text x="90" y="425" fill="#f5f2ea" font-family="Arial,sans-serif" font-weight="700" font-size="65">that feel alive.</text>
+</svg>
